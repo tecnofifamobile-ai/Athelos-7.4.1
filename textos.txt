@@ -1,0 +1,174 @@
+TEXTOS COMUNES
+
+Athelos Group
+Home | About | Research | Products | Civic | Systems | Contact
+
+School project · Computer Applications 7.4.1
+Contact
+
+1 — Home
+
+Engineering for everyone.
+
+We create digital tools and investigate the potential of artificial intelligence (AI) for studying, working and accessing public services.
+
+About Athelos
+
+Our work
+
+Applied research
+
+What can AI do well, and where does it fail?
+
+Digital products
+
+How can digital tools be used to make studying easier?
+
+Civic technology
+
+How can we make public information more accessible?
+
+Systems
+
+What makes digital tools run effectively?
+
+2 — About
+
+About Athelos Group.
+
+We’re an organisation based in Spain researching the workings of AI and building digital products to facilitate learning and access to public services.
+
+How do we begin?
+
+We begin with a question that a user might ask in daily life: ‘can you say it differently?’ When designing a product, we consider who can use the product and how to protect user data.
+
+Explore our research
+
+3 — Research
+
+Applied research.
+
+At Athelos Labs, we seek to understand when AI genuinely benefits users through small scale studies.
+
+For example, if you were asked to write a short paragraph summarising a text with and without AI, which was better? Were any details left out? We would also analyse the risks and costs associated with using AI in a product.
+
+Explore our products
+
+4 — Products
+
+Cognitia.
+
+Cognitia is our first product. At this stage, we're only targeting upper secondary students in Spain.
+
+Learn at your own speed
+
+A topic might be better understood with a different explanation. We think that AI could be used to tailor explanations and activities to your learning style. Cognitia is under development.
+
+Contact Athelos
+
+5 — Civic
+
+Civic tech.
+
+Our aim at Athelos Civic is to make it easier to access public data and public services, particularly in Spain and the EU.
+
+The importance of plain language
+
+Ever started to complete a form, only to get stuck midway? Providing a simple example helps clarify what you need to do next. We're not a public agency, and our solutions would not substitute for professional guidance.
+
+About Athelos
+
+6 — Systems
+
+Systems.
+
+Athelos Systems works on the tools required by our developers to create, test and deploy software.
+
+What happens when an update breaks something?
+
+Imagine you're building a website, and a new update disables the navigation bar. If you test each change individually, it's easier to detect these issues and resolve them before your customers notice them.
+
+Discover our research
+
+7 — Contact
+
+Reach out.
+
+Questions about Athelos Group or Cognitia? Want to collaborate with us? Please email contact@athelosgroup.com.
+
+Questionnaire on AI and technology
+
+Are you using AI in your studies? This brief survey is designed for your classroom. It can be filled in digitally or printed. Answers will not be shared with Athelos Group.
+
+Download PDF
+
+TEXTOS ALTERNATIVOS
+
+Blue lines forming a twisted circle
+
+Four people around a table talking about work
+
+Bar and pie charts printed out on a sheet of paper
+
+A student writing at a desk in a library
+
+People crossing a pedestrian area in Madrid
+
+Multiple racks of servers in a data centre
+
+A laptop, phone, and notebook on a table
+
+CUESTIONARIO PDF
+
+Computer Applications 7.4.1
+QUESTIONNAIRE
+Technology and AI
+in Education
+Type your answers in a PDF reader or print this page and write by hand.
+Do not include your name or any other personal information. There is no need to submit this questionnaire.
+A
+USING TECHNOLOGY
+01
+How frequently do you use technology to complete assignments at school? Select one answer.
+Never
+Less than once a week
+1-2 days a week
+3-5 days a week
+6-7 days a week
+02
+What have you used AI for when completing schoolwork?
+Select all that apply. If you have never used AI, leave this question blank.
+Brainstorm ideas for a task
+Refine some writing
+Learn about something difficult
+Translate a word or phrase
+Practice a skill
+Create a study guide
+B
+YOUR OPINIONS
+Select one answer for each question.
+03
+How much do you agree with the following statement: AI helps students to understand difficult topics.
+Strongly disagree
+Disagree
+Neutral
+Agree
+Strongly agree
+04
+How confident are you that you could determine if an AI’s answer was correct?
+Not at all
+Slightly
+Somewhat
+Very
+Extremely
+C
+SHORT ANSWERS
+Provide 1-2 sentences for each response.
+05
+Provide one example of how technology could improve the learning experience in a class.
+06
+Identify one danger associated with using AI to complete schoolwork.
+07
+What actions would you take if you received an answer from an AI tool that you felt was not accurate?
+END OF QUESTIONNAIRE
+1 / 1
